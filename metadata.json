@@ -1,0 +1,6 @@
+{
+  "name": "ZabanGo - Persian to German & English Learner",
+  "description": "An AI-powered language learning app for Persian speakers to learn German and English up to B1 level. Features dynamic lessons, flashcards, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
